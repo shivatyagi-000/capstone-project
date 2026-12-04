@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shiva Tyagi | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Header & Navbar */
+    header {
+      background: linear-gradient(90deg, #1d4ed8, #7c3aed);
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h2 {
+      font-size: 22px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #2563eb, #9333ea, #ec4899);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto 20px auto;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      background-color: #ffffff;
+      color: #1d4ed8;
+      padding: 10px 22px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h2 {
+      color: #1d4ed8;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 6px;
+    }
+
+    /* Skills Badges */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .skill {
+      padding: 8px 15px;
+      border-radius: 20px;
+      color: white;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .s1 { background-color: #2563eb; }
+    .s2 { background-color: #7c3aed; }
+    .s3 { background-color: #db2777; }
+    .s4 { background-color: #059669; }
+    .s5 { background-color: #d97706; }
+
+    /* Projects */
+    .project-item {
+      background-color: #f8fafc;
+      border-left: 5px solid #7c3aed;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+    }
+
+    .project-item h3 {
+      color: #111827;
+      margin-bottom: 5px;
+    }
+
+    .project-item p {
+      font-size: 15px;
+      color: #4b5563;
+    }
+
+    /* Contact Form */
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 15px 0;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    button {
+      background: linear-gradient(90deg, #2563eb, #7c3aed);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1e293b;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 18px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h2>Shiva Tyagi</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Hello, I'm Shiva Tyagi</h1>
+    <p>1st Year B.Tech CSE (AI & ML) Student at K.R. Mangalam University</p>
+    <a href="#projects" class="hero-btn">See My Projects</a>
+  </div>
+
+  <div class="container">
+
+    <!-- About Section -->
+    <div class="card" id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a first-year B.Tech student pursuing Computer Science and Engineering with specialization in
+        Artificial Intelligence & Machine Learning (AI & ML) at <strong>K.R. Mangalam University</strong>.
+        I enjoy learning the basics of programming, web development, and building simple beginner projects.
+      </p>
+    </div>
+
+    <!-- Skills Section -->
+    <div class="card" id="skills">
+      <h2>My Skills</h2>
+      <div class="skills-list">
+        <span class="skill s1">HTML</span>
+        <span class="skill s2">CSS</span>
+        <span class="skill s3">Python Basics</span>
+        <span class="skill s4">C Programming</span>
+        <span class="skill s5">Git & GitHub</span>
+      </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div class="card" id="projects">
+      <h2>My Projects</h2>
+
+      <div class="project-item">
+        <h3>1. Daily Task Tracker</h3>
+        <p>A simple to-do and task tracker webpage made using HTML and CSS to organize daily college assignments and study goals.</p>
+      </div>
+
+      <div class="project-item">
+        <h3>2. Simple Calculator</h3>
+        <p>A basic calculator program built in Python to perform addition, subtraction, multiplication, and division.</p>
+      </div>
+
+      <div class="project-item">
+        <h3>3. Personal Portfolio Website</h3>
+        <p>This beginner portfolio website created using basic HTML and CSS for my 1st-year web development practice.</p>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="card" id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name" required />
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+
+        <label>Message</label>
+        <textarea rows="4" placeholder="Write your message here..."></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made by Shiva Tyagi | B.Tech CSE (AI & ML), K.R. Mangalam University</p>
+  </footer>
+
+</body>
+</html>
